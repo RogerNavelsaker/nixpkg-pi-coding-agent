@@ -16,7 +16,6 @@ Nix packaging for `@mariozechner/pi-coding-agent` using Bun and `bun2nix`.
 - Builds the upstream package as an internal Bun application with `bun2nix`
 - Exposes the canonical `pi-coding-agent` binary
 - Injects the pinned `RogerNavelsaker/os-eco-pi-extension` package via Pi's explicit `-e` path hook
-- Preserves useful alias metadata in the manifest for external wrappers
 - Provides a manifest sync script for updating the pinned npm metadata
 
 ## Files

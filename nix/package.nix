@@ -14,28 +14,6 @@ let
     if builtins.hasAttr manifest.meta.licenseSpdx licenseMap
     then licenseMap.${manifest.meta.licenseSpdx}
     else lib.licenses.unfree;
-  aliasSpecs = map (
-    alias:
-    if builtins.isString alias then
-      {
-        name = alias;
-        args = [ ];
-      }
-    else
-      alias
-  ) (manifest.binary.aliases or [ ]);
-  renderAliasArgs = args: lib.concatMapStringsSep " " lib.escapeShellArg args;
-  aliasOutputLinks = lib.concatMapStrings (
-    alias:
-    ''
-      mkdir -p "${"$" + alias.name}/bin"
-      cat > "${"$" + alias.name}/bin/${alias.name}" <<EOF
-#!${lib.getExe bash}
-exec "$out/bin/${manifest.binary.name}" ${renderAliasArgs alias.args} "\$@"
-EOF
-      chmod +x "${"$" + alias.name}/bin/${alias.name}"
-    ''
-  ) aliasSpecs;
   src = lib.fileset.toSource {
     root = ../.;
     fileset = lib.fileset.unions [
@@ -115,10 +93,7 @@ symlinkJoin {
   pname = manifest.binary.name;
   version = packageVersion;
   name = "${manifest.binary.name}-${packageVersion}";
-  outputs = [ "out" ] ++ map (alias: alias.name) aliasSpecs;
+  outputs = [ "out" ];
   paths = [ basePackage ];
-  postBuild = ''
-    ${aliasOutputLinks}
-  '';
   meta = basePackage.meta;
 }

@@ -9,40 +9,7 @@
   "binary": {
     "name": "pi-coding-agent",
     "upstreamName": "pi",
-    "entrypoint": "dist/bundle/cli.js",
-    "aliases": [
-      {
-        "name": "pi",
-        "args": []
-      },
-      {
-        "name": "gmi",
-        "args": [
-          "--provider",
-          "google",
-          "--model",
-          "gemini-3.1-pro-preview"
-        ]
-      },
-      {
-        "name": "cc",
-        "args": [
-          "--provider",
-          "anthropic",
-          "--model",
-          "claude-opus-4-6"
-        ]
-      },
-      {
-        "name": "cod",
-        "args": [
-          "--provider",
-          "openai-codex",
-          "--model",
-          "gpt-5.4"
-        ]
-      }
-    ]
+    "entrypoint": "dist/bundle/cli.js"
   },
   "dist": {
     "url": "https://registry.npmjs.org/@earendil-works/pi-coding-agent/-/pi-coding-agent-1.7.0.tgz",

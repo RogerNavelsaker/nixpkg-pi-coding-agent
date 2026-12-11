@@ -3,7 +3,7 @@
   "package": {
     "repo": "pi-coding-agent",
     "npmName": "@earendil-works/pi-coding-agent",
-    "version": "1.9.0",
+    "version": "1.9.1",
     "packageRevision": 4
   },
   "binary": {
@@ -45,8 +45,8 @@
     ]
   },
   "dist": {
-    "url": "https://registry.npmjs.org/@earendil-works/pi-coding-agent/-/pi-coding-agent-1.9.0.tgz",
-    "hash": "sha512-ktE3RzkYPjKoxJAOU6cthRjE9BtRmEvhEB9LCPCyQBjZfQgflcBLCHV6bf+d+Ng2Rxm5rg+bkYuRkmDcgBH4oA=="
+    "url": "https://registry.npmjs.org/@earendil-works/pi-coding-agent/-/pi-coding-agent-1.9.1.tgz",
+    "hash": "sha512-IAzHs+gTRro5W8vYKXeiP2MX6XgfjcTdTO/bflQQRRdlYz5j3cQHAS1wpJne1/kBCOyTxnGMxqmk5DpQHZkmLw=="
   },
   "meta": {
     "description": "Coding agent CLI with read, bash, edit, write tools and session management",

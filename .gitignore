@@ -1,4 +1,5 @@
 .direnv/
 result
 node_modules/
-.devenv/
+.den/.cache
+.den/.gc-root

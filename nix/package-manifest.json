@@ -4,7 +4,7 @@
     "repo": "pi-coding-agent",
     "npmName": "@earendil-works/pi-coding-agent",
     "version": "1.12.0",
-    "packageRevision": 4
+    "packageRevision": 5
   },
   "binary": {
     "name": "pi-coding-agent",
